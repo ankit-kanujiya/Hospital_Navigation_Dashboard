@@ -1,0 +1,3 @@
+# This project uses Node.js (not Python).
+# Install dependencies with: npm install
+# Start the app with: npm start
